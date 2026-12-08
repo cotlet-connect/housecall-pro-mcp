@@ -145,7 +145,7 @@ As an API endpoint: Yes. Save the open-estimates check as an endpoint in Cotlet 
 
 #### How do I make Housecall Pro convert approved estimates into jobs and book the first visit without me touching it?
 
-Partly. Housecall Pro's Pipeline tracks estimates through stages. With Cotlet, your agent finds approved estimates in your signed-in account, creates the job and proposes the first visit on the Schedule. Nothing changes until you say yes.
+Yes. Housecall Pro's Pipeline tracks estimates through stages. With Cotlet, an automation checks your account every 15 minutes in the cloud, creates a job for each approved estimate and books the first visit on the Schedule. Nothing is created until you say yes to the rule once. After that it runs on its own. It works with your computer off.
 
 Ask your agent: "Find approved Housecall Pro estimates with no job yet, create the job for each and propose the first visit time. Show me the list before booking."
 
@@ -159,7 +159,7 @@ Ask your agent: "Read this week's new job requests in Housecall Pro, list the on
 
 #### How do I connect Housecall Pro to a call tracking tool like CallRail or my phone system?
 
-Partly. Housecall Pro keeps a lead source on each job. With Cotlet, your agent matches the calls listed in your tracking tool, signed in in the same Cloud Browser, to jobs in Housecall Pro and fills in the lead source. Nothing changes until you say yes.
+Yes. Housecall Pro keeps a lead source on each job. With Cotlet, an automation matches the calls listed in your tracking tool, signed in in the same Cloud Browser, to jobs in Housecall Pro and fills in the lead source every day. Nothing is changed until you say yes to the rule once. After that it runs on its own.
 
 Ask your agent: "Match last week's CallRail calls to Housecall Pro jobs by phone number and propose the lead source for each job. Show me before saving."
 
@@ -201,7 +201,7 @@ As an API endpoint: Yes. Save the day's job read as an endpoint in Cotlet and ca
 
 #### How do I connect Housecall Pro to GoHighLevel so new leads and booked jobs sync both ways?
 
-Partly. Housecall Pro's Zapier app only creates customers. With Cotlet, your agent copies new leads from GoHighLevel into Housecall Pro and booked jobs back, both signed in in the same Cloud Browser. Nothing changes until you say yes.
+Yes. Housecall Pro's Zapier app only creates customers. With Cotlet, an automation runs every 15 minutes in the cloud, copies new leads from GoHighLevel into Housecall Pro and booked jobs back, both signed in in the same Cloud Browser. Nothing is added until you say yes to the rule once. After that it runs on its own.
 
 Ask your agent: "Compare new GoHighLevel contacts with Housecall Pro customers and list the ones missing in Housecall Pro. Show me before adding them."
 
@@ -211,7 +211,7 @@ As an API endpoint: Yes. Save the sync as an endpoint in Cotlet and call it ever
 
 #### How do I connect Housecall Pro to QuickBooks Online without getting duplicate invoices?
 
-Partly. Housecall Pro has a QuickBooks Online sync with sync alerts and a help article on duplicate invoice errors. With Cotlet, your agent finds invoices that exist twice in QuickBooks or failed to sync and lists them for you. Nothing changes until you say yes.
+Yes. Housecall Pro has a QuickBooks Online sync with sync alerts. With Cotlet, an automation checks both accounts every day, voids the extra copy of an invoice in QuickBooks and re-sends the ones that failed to sync. Nothing is removed until you say yes to the rule once. After that it runs on its own.
 
 Ask your agent: "Compare this month's Housecall Pro invoices with QuickBooks Online, list the duplicates and the ones that failed to sync. Do not change anything."
 
@@ -233,7 +233,7 @@ Ask your agent: "Open my Housecall Pro service plans, list each plan's visits an
 
 #### How do I turn tracked technician hours in Housecall Pro into payroll automatically, or export them to Gusto or QuickBooks?
 
-Partly. Housecall Pro has time tracking and a payroll feature under Time & Attendance. With Cotlet, your agent reads each technician's hours for the pay period and gives you a table, or enters them in Gusto or QuickBooks, signed in in the same Cloud Browser. Nothing changes until you say yes.
+Yes. Housecall Pro has time tracking and payroll under Time & Attendance. With Cotlet, an automation reads each technician's hours for the pay period and enters them in Gusto or QuickBooks, both signed in in your Cloud Browser. Nothing is entered until you say yes to the rule once. After that it runs on its own.
 
 Ask your agent: "Read each technician's tracked hours in Housecall Pro for last week and give me a table with regular and overtime hours for payroll."
 
@@ -251,7 +251,7 @@ As an API endpoint: Yes. Save the export as an endpoint in Cotlet and call it ev
 
 #### Why does Housecall Pro say '0 imported' when I import my Jobber customers from CSV, and how do I fix the file?
 
-Partly. Housecall Pro has an import wizard for customers and jobs with its own column rules. With Cotlet, your agent compares your Jobber CSV with those rules, fixes the columns and adds the customers in your signed-in account. Nothing changes until you say yes.
+Yes. Housecall Pro has an import wizard for customers and jobs with its own column rules. With Cotlet, your agent compares your Jobber CSV with those rules, fixes the columns and adds the customers in your signed-in account. Nothing is added until you say yes. After that it does the whole import itself.
 
 Ask your agent: "Check my Jobber customer CSV against the Housecall Pro import columns, fix the file and then add the customers. Show me the fixed rows first."
 
@@ -283,7 +283,7 @@ As an API endpoint: Yes. Turn the check into an endpoint in Cotlet and call it n
 
 #### How do I send 'on my way' texts and appointment reminders automatically in Housecall Pro?
 
-Partly. Housecall Pro sends SMS job reminders and has automated text campaigns on its own. With Cotlet, your agent checks tomorrow's schedule, finds jobs with no reminder or opt-in and drafts the message. Nothing is sent until you say yes.
+Partly. Housecall Pro sends SMS job reminders on its own. With Cotlet, an automation checks tomorrow's schedule daily and sends reminders for jobs missing one. The on my way text needs the technician to start the trip in the app. Nothing is sent until you say yes to the rule once. After that it runs on its own.
 
 Ask your agent: "Check tomorrow's Housecall Pro schedule, list customers who have no reminder set up and draft a short reminder text for each."
 
