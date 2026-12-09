@@ -169,7 +169,7 @@ As an API endpoint: Yes. Save the matching as an endpoint in Cotlet and call it 
 
 #### How do I connect Housecall Pro to Google Ads and GA4 so I can track which ad produced which job?
 
-Partly. Housecall Pro has lead sources and a Marketing dashboard with an ROI table. With Cotlet, your agent reads your jobs and revenue by source in Housecall Pro and lines them up with spend from Google Ads, signed in in the same Cloud Browser.
+Yes. Housecall Pro has lead sources and a Marketing dashboard with an ROI table. With Cotlet, your agent reads your jobs and revenue by source in Housecall Pro and lines them up with spend from Google Ads, signed in in the same Cloud Browser. It hands back a table or Google Sheet, and an automation can refresh it weekly.
 
 Ask your agent: "Read last month's Housecall Pro jobs and revenue by lead source and compare them with my Google Ads spend per campaign. Give me one table."
 
@@ -227,7 +227,7 @@ As an API endpoint: Yes. Save the comparison as an endpoint in Cotlet and call i
 
 #### Can AI find out why my Housecall Pro service plan payments show a $0 invoice on each visit?
 
-Partly. Cotlet cannot change how Housecall Pro bills. Your agent opens the service plan, its visits and invoices in your signed-in account, lists which visits carry a $0 invoice and reports how each plan is set up, so you or support can fix it.
+Yes. Cotlet cannot change how Housecall Pro bills. Your agent opens the service plan, its visits and invoices in your signed-in account, lists which visits carry a $0 invoice and reports how each plan is set up, so you or support can fix it. It only reads.
 
 Ask your agent: "Open my Housecall Pro service plans, list each plan's visits and invoice amounts and tell me which visits show a $0 invoice."
 
